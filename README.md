@@ -1,6 +1,6 @@
 # 🔍 Phishing URL Detection System
 
-A Machine Learning-based web application that detects whether a URL is **Phishing or Legitimate** using a hybrid approach (URL features + NLP).
+A Machine Learning-based web application that detects whether a URL is **Phishing or Legitimate** using a hybrid approach (URL features).
 
 ---
 
